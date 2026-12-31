@@ -1,8 +1,8 @@
 # Deadlock Soyjaks
 
-**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 16 skins · 154.1 MB
+**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 18 skins · 167.3 MB
 
-Includes Abrams, Ivy, Solomon, Dynamo, Paradox, Holliday, Seven, Shiv, Bebop, Infernus, Celeste, Doorman, Rat King, Nurse Harrow, Victor and Mina. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
+Includes Abrams, Ivy, Solomon, Dynamo, Paradox, Holliday, Seven, Shiv, Bebop, Infernus, Celeste, Doorman, Rat King, Nurse Harrow, Victor, Mina, Viscous and Paige. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
 
 The combined file uses Git LFS. Use **Download Soyjaks.vpk** above or select **Download raw file** on GitHub.
 
@@ -26,6 +26,8 @@ All skins keep the original voice lines. Open a hero’s folder for the Blender 
 | <a href="Nurse-Harrow/"><img src="Nurse-Harrow/previews/cover.png" width="112" alt="Nurse Harrow"></a> | **[Nurse Harrow](Nurse-Harrow/)**<br>Iceberg Soyjak | <img src="Nurse-Harrow/previews/portraits.png" width="320" alt="Nurse Harrow portraits"> | [Download VPK](Nurse-Harrow/Iceberg-Soyjak-Nurse-Harrow.vpk?raw=true) |
 | <a href="Victor/"><img src="Victor/previews/cover.png" width="112" alt="Victor"></a> | **[Victor](Victor/)**<br>Square Specs Soyjak | <img src="Victor/previews/portraits.png" width="320" alt="Victor portraits"> | [Download VPK](Victor/Square-Specs-Soyjak-Victor.vpk?raw=true) |
 | <a href="Mina/"><img src="Mina/previews/cover.png" width="112" alt="Mina"></a> | **[Mina](Mina/)**<br>Nocturne | <img src="Mina/previews/portraits.png" width="320" alt="Mina portraits"> | [Download VPK](Mina/Nocturne-Mina.vpk?raw=true) |
+| <a href="Viscous/"><img src="Viscous/previews/cover.png" width="112" alt="Viscous"></a> | **[Viscous](Viscous/)**<br>Crosshatch Soyjak | <img src="Viscous/previews/portraits.png" width="320" alt="Viscous portraits"> | [Download VPK](Viscous/Crosshatch-Soyjak-Viscous.vpk?raw=true) |
+| <a href="Paige/"><img src="Paige/previews/cover.png" width="112" alt="Paige"></a> | **[Paige](Paige/)**<br>Daisy | <img src="Paige/previews/portraits.png" width="320" alt="Paige portraits"> | [Download VPK](Paige/Daisy-Paige.vpk?raw=true) |
 
 ## Install
 
