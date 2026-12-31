@@ -1,8 +1,8 @@
 # Deadlock Soyjaks
 
-**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 7 skins · 52.1 MB
+**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 8 skins · 64.8 MB
 
-Includes Abrams, Ivy, Solomon, Dynamo, Holliday, Seven and Shiv. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
+Includes Abrams, Ivy, Solomon, Dynamo, Holliday, Seven, Shiv and Bebop. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
 
 All skins keep the original voice lines. Open a hero’s folder for the Blender project, editable icons and videos.
 
@@ -15,6 +15,7 @@ All skins keep the original voice lines. Open a hero’s folder for the Blender 
 | <a href="Holliday/"><img src="Holliday/previews/cover.png" width="112" alt="Holliday"></a> | **[Holliday](Holliday/)**<br>Bead Maze Soyjak | <img src="Holliday/previews/portraits.png" width="320" alt="Holliday portraits"> | [Download VPK](Holliday/Bead-Maze-Soyjak-Holliday.vpk?raw=true) |
 | <a href="Seven/"><img src="Seven/previews/cover.png" width="112" alt="Seven"></a> | **[Seven](Seven/)**<br>Cabin Soyjak | <img src="Seven/previews/portraits.png" width="320" alt="Seven portraits"> | [Download VPK](Seven/Cabin-Soyjak-Seven.vpk?raw=true) |
 | <a href="Shiv/"><img src="Shiv/previews/cover.png" width="112" alt="Shiv"></a> | **[Shiv](Shiv/)**<br>Nest Soyjak | <img src="Shiv/previews/portraits.png" width="320" alt="Shiv portraits"> | [Download VPK](Shiv/Nest-Soyjak-Shiv.vpk?raw=true) |
+| <a href="Bebop/"><img src="Bebop/previews/cover.png" width="112" alt="Bebop"></a> | **[Bebop](Bebop/)**<br>Cage Soyjak | <img src="Bebop/previews/portraits.png" width="320" alt="Bebop portraits"> | [Download VPK](Bebop/Cage-Soyjak-Bebop.vpk?raw=true) |
 
 ## Install
 
