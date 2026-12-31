@@ -1,0 +1,8 @@
+* text=auto
+*.vpk binary
+*.blend binary
+*.mp4 binary
+*.png binary
+*.svg binary
+*.md text eol=lf
+*.json text eol=lf
