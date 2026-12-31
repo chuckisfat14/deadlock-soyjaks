@@ -1,6 +1,6 @@
 # Deadlock Soyjaks
 
-**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 13 skins · 123.8 MB
+**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 13 skins · 123.9 MB
 
 Includes Abrams, Ivy, Solomon, Dynamo, Paradox, Holliday, Seven, Shiv, Bebop, Infernus, Celeste, Doorman and Rat King. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
 

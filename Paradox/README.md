@@ -1,6 +1,6 @@
 # Blender Soyjak for Paradox
 
-A blender with pink brain pieces crowns a lopsided, open-mouthed face.
+A clear, open-sided blender with six pink brain fragments crowns a lopsided, open-mouthed face.
 
 **[Download the VPK](Blender-Soyjak-Paradox.vpk?raw=true)** · [Turntable](previews/turntable.mp4) · [Motion preview](previews/motion.mp4) · [Icon sheet](previews/icons.png)
 
