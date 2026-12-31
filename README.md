@@ -5,6 +5,8 @@ Individual skins with custom models and portraits. Each VPK keeps the hero’s o
 | Preview | Hero | Top bar | Download |
 | --- | --- | --- | --- |
 | <a href="Abrams/"><img src="Abrams/previews/cover.png" width="112" alt="Abrams"></a> | **[Abrams](Abrams/)**<br>Brain Bridge Soyjak | <img src="Abrams/previews/portraits.png" width="320" alt="Abrams portraits"> | [Download VPK](Abrams/Brain-Bridge-Soyjak-Abrams.vpk?raw=true) |
+| <a href="Ivy/"><img src="Ivy/previews/cover.png" width="112" alt="Ivy"></a> | **[Ivy](Ivy/)**<br>Waterfall Soyjak | <img src="Ivy/previews/portraits.png" width="320" alt="Ivy portraits"> | [Download VPK](Ivy/Waterfall-Soyjak-Ivy.vpk?raw=true) |
+| <a href="Solomon/"><img src="Solomon/previews/cover.png" width="112" alt="Solomon"></a> | **[Solomon](Solomon/)**<br>Chessboard Soyjak | <img src="Solomon/previews/portraits.png" width="320" alt="Solomon portraits"> | [Download VPK](Solomon/Chessboard-Soyjak-Solomon.vpk?raw=true) |
 
 ## Install
 
