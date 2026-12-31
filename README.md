@@ -1,8 +1,8 @@
 # Deadlock Soyjaks
 
-**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 15 skins · 147.8 MB
+**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 16 skins · 154.1 MB
 
-Includes Abrams, Ivy, Solomon, Dynamo, Paradox, Holliday, Seven, Shiv, Bebop, Infernus, Celeste, Doorman, Rat King, Nurse Harrow and Victor. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
+Includes Abrams, Ivy, Solomon, Dynamo, Paradox, Holliday, Seven, Shiv, Bebop, Infernus, Celeste, Doorman, Rat King, Nurse Harrow, Victor and Mina. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
 
 The combined file uses Git LFS. Use **Download Soyjaks.vpk** above or select **Download raw file** on GitHub.
 
@@ -25,6 +25,7 @@ All skins keep the original voice lines. Open a hero’s folder for the Blender 
 | <a href="Rat-King/"><img src="Rat-King/previews/cover.png" width="112" alt="Rat King"></a> | **[Rat King](Rat-King/)**<br>Carousel Soyjak | <img src="Rat-King/previews/portraits.png" width="320" alt="Rat King portraits"> | [Download VPK](Rat-King/Carousel-Soyjak-Rat-King.vpk?raw=true) |
 | <a href="Nurse-Harrow/"><img src="Nurse-Harrow/previews/cover.png" width="112" alt="Nurse Harrow"></a> | **[Nurse Harrow](Nurse-Harrow/)**<br>Iceberg Soyjak | <img src="Nurse-Harrow/previews/portraits.png" width="320" alt="Nurse Harrow portraits"> | [Download VPK](Nurse-Harrow/Iceberg-Soyjak-Nurse-Harrow.vpk?raw=true) |
 | <a href="Victor/"><img src="Victor/previews/cover.png" width="112" alt="Victor"></a> | **[Victor](Victor/)**<br>Square Specs Soyjak | <img src="Victor/previews/portraits.png" width="320" alt="Victor portraits"> | [Download VPK](Victor/Square-Specs-Soyjak-Victor.vpk?raw=true) |
+| <a href="Mina/"><img src="Mina/previews/cover.png" width="112" alt="Mina"></a> | **[Mina](Mina/)**<br>Nocturne | <img src="Mina/previews/portraits.png" width="320" alt="Mina portraits"> | [Download VPK](Mina/Nocturne-Mina.vpk?raw=true) |
 
 ## Install
 
