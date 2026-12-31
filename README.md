@@ -1,8 +1,10 @@
 # Deadlock Soyjaks
 
-**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 11 skins · 99.9 MB
+**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 13 skins · 123.8 MB
 
-Includes Abrams, Ivy, Solomon, Dynamo, Paradox, Holliday, Seven, Shiv, Bebop, Infernus and Celeste. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
+Includes Abrams, Ivy, Solomon, Dynamo, Paradox, Holliday, Seven, Shiv, Bebop, Infernus, Celeste, Doorman and Rat King. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
+
+The combined file uses Git LFS. Use **Download Soyjaks.vpk** above or select **Download raw file** on GitHub.
 
 All skins keep the original voice lines. Open a hero’s folder for the Blender project, editable icons and videos.
 
@@ -19,6 +21,8 @@ All skins keep the original voice lines. Open a hero’s folder for the Blender 
 | <a href="Bebop/"><img src="Bebop/previews/cover.png" width="112" alt="Bebop"></a> | **[Bebop](Bebop/)**<br>Cage Soyjak | <img src="Bebop/previews/portraits.png" width="320" alt="Bebop portraits"> | [Download VPK](Bebop/Cage-Soyjak-Bebop.vpk?raw=true) |
 | <a href="Infernus/"><img src="Infernus/previews/cover.png" width="112" alt="Infernus"></a> | **[Infernus](Infernus/)**<br>Candle Soyjak | <img src="Infernus/previews/portraits.png" width="320" alt="Infernus portraits"> | [Download VPK](Infernus/Candle-Soyjak-Infernus.vpk?raw=true) |
 | <a href="Celeste/"><img src="Celeste/previews/cover.png" width="112" alt="Celeste"></a> | **[Celeste](Celeste/)**<br>Twin Spires Soyjak | <img src="Celeste/previews/portraits.png" width="320" alt="Celeste portraits"> | [Download VPK](Celeste/Twin-Spires-Soyjak-Celeste.vpk?raw=true) |
+| <a href="Doorman/"><img src="Doorman/previews/cover.png" width="112" alt="Doorman"></a> | **[Doorman](Doorman/)**<br>Chad | <img src="Doorman/previews/portraits.png" width="320" alt="Doorman portraits"> | [Download VPK](Doorman/Chad-Doorman.vpk?raw=true) |
+| <a href="Rat-King/"><img src="Rat-King/previews/cover.png" width="112" alt="Rat King"></a> | **[Rat King](Rat-King/)**<br>Carousel Soyjak | <img src="Rat-King/previews/portraits.png" width="320" alt="Rat King portraits"> | [Download VPK](Rat-King/Carousel-Soyjak-Rat-King.vpk?raw=true) |
 
 ## Install
 
