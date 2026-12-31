@@ -1,8 +1,8 @@
 # Deadlock Soyjaks
 
-**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 13 skins · 123.9 MB
+**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 14 skins · 138.8 MB
 
-Includes Abrams, Ivy, Solomon, Dynamo, Paradox, Holliday, Seven, Shiv, Bebop, Infernus, Celeste, Doorman and Rat King. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
+Includes Abrams, Ivy, Solomon, Dynamo, Paradox, Holliday, Seven, Shiv, Bebop, Infernus, Celeste, Doorman, Rat King and Victor. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
 
 The combined file uses Git LFS. Use **Download Soyjaks.vpk** above or select **Download raw file** on GitHub.
 
@@ -23,6 +23,7 @@ All skins keep the original voice lines. Open a hero’s folder for the Blender 
 | <a href="Celeste/"><img src="Celeste/previews/cover.png" width="112" alt="Celeste"></a> | **[Celeste](Celeste/)**<br>Twin Spires Soyjak | <img src="Celeste/previews/portraits.png" width="320" alt="Celeste portraits"> | [Download VPK](Celeste/Twin-Spires-Soyjak-Celeste.vpk?raw=true) |
 | <a href="Doorman/"><img src="Doorman/previews/cover.png" width="112" alt="Doorman"></a> | **[Doorman](Doorman/)**<br>Chad | <img src="Doorman/previews/portraits.png" width="320" alt="Doorman portraits"> | [Download VPK](Doorman/Chad-Doorman.vpk?raw=true) |
 | <a href="Rat-King/"><img src="Rat-King/previews/cover.png" width="112" alt="Rat King"></a> | **[Rat King](Rat-King/)**<br>Carousel Soyjak | <img src="Rat-King/previews/portraits.png" width="320" alt="Rat King portraits"> | [Download VPK](Rat-King/Carousel-Soyjak-Rat-King.vpk?raw=true) |
+| <a href="Victor/"><img src="Victor/previews/cover.png" width="112" alt="Victor"></a> | **[Victor](Victor/)**<br>Square Specs Soyjak | <img src="Victor/previews/portraits.png" width="320" alt="Victor portraits"> | [Download VPK](Victor/Square-Specs-Soyjak-Victor.vpk?raw=true) |
 
 ## Install
 
