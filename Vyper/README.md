@@ -1,6 +1,6 @@
 # Blackout Soyjak for Vyper
 
-Heavy glasses and a narrow scream split the face between white light and an inky black shadow.
+Glassy eyes, dark tear tracks and a wide toothy grin over a long neck shaded in charcoal.
 
 **[Download the VPK](Blackout-Soyjak-Vyper.vpk?raw=true)** · [Turntable](previews/turntable.mp4) · [Motion preview](previews/motion.mp4) · [Icon sheet](previews/icons.png)
 

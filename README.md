@@ -1,8 +1,10 @@
 # Deadlock Soyjaks
 
-**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 34 skins · 358.0 MB
+**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 36 skins · 379.3 MB
 
-Includes Abrams, Apollo, Bebop, Billy, Celeste, Deadman Danny, Doorman, Dynamo, Graves, Grey Talon, Holliday, Infernus, Ivy, Kelvin, Lash, McGinnis, Mina, Mirage, Nurse Harrow, Paige, Paradox, Pocket, Rat King, Rem, Seven, Shiv, Sinclair, Solomon, Victor, Vindicta, Viscous, Vyper, Wraith and Yamato. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
+Includes Abrams, Apollo, Baba, Bebop, Billy, Celeste, Deadman Danny, Doorman, Dynamo, Graves, Grey Talon, Holliday, Infernus, Ivy, Kelvin, Lash, McGinnis, Mina, Mirage, Nurse Harrow, Paige, Paradox, Pocket, Rat King, Rem, Seven, Shiv, Sinclair, Solomon, Victor, Vindicta, Violet, Viscous, Vyper, Wraith and Yamato. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
+
+Baba and Violet are flagged as in development in build 6965. Skins do not unlock heroes. A game update may change their models.
 
 The combined file uses Git LFS. Use **Download Soyjaks.vpk** above or select **Download raw file** on GitHub.
 
@@ -12,6 +14,7 @@ All skins keep the original voice lines. Open a hero’s folder for the Blender 
 | --- | --- | --- | --- |
 | <a href="Abrams/"><img src="Abrams/previews/cover.png" width="112" alt="Abrams"></a> | **[Abrams](Abrams/)**<br>Brain Bridge Soyjak | <img src="Abrams/previews/portraits.png" width="320" alt="Abrams portraits"> | [Download VPK](Abrams/Brain-Bridge-Soyjak-Abrams.vpk?raw=true) |
 | <a href="Apollo/"><img src="Apollo/previews/cover.png" width="112" alt="Apollo"></a> | **[Apollo](Apollo/)**<br>Hellfire Soyjak | <img src="Apollo/previews/portraits.png" width="320" alt="Apollo portraits"> | [Download VPK](Apollo/Hellfire-Soyjak-Apollo.vpk?raw=true) |
+| <a href="Baba/"><img src="Baba/previews/cover.png" width="112" alt="Baba"></a> | **[Baba](Baba/)**<br>Buttercup | <img src="Baba/previews/portraits.png" width="320" alt="Baba portraits"> | [Download VPK](Baba/Buttercup-Baba.vpk?raw=true) |
 | <a href="Bebop/"><img src="Bebop/previews/cover.png" width="112" alt="Bebop"></a> | **[Bebop](Bebop/)**<br>Cage Soyjak | <img src="Bebop/previews/portraits.png" width="320" alt="Bebop portraits"> | [Download VPK](Bebop/Cage-Soyjak-Bebop.vpk?raw=true) |
 | <a href="Billy/"><img src="Billy/previews/cover.png" width="112" alt="Billy"></a> | **[Billy](Billy/)**<br>Twin Spires Soyjak | <img src="Billy/previews/portraits.png" width="320" alt="Billy portraits"> | [Download VPK](Billy/Twin-Spires-Soyjak-Billy.vpk?raw=true) |
 | <a href="Celeste/"><img src="Celeste/previews/cover.png" width="112" alt="Celeste"></a> | **[Celeste](Celeste/)**<br>Real Unicorn | <img src="Celeste/previews/portraits.png" width="320" alt="Celeste portraits"> | [Download VPK](Celeste/Real-Unicorn-Celeste.vpk?raw=true) |
@@ -28,7 +31,7 @@ All skins keep the original voice lines. Open a hero’s folder for the Blender 
 | <a href="McGinnis/"><img src="McGinnis/previews/cover.png" width="112" alt="McGinnis"></a> | **[McGinnis](McGinnis/)**<br>Pink Tee Soyjak | <img src="McGinnis/previews/portraits.png" width="320" alt="McGinnis portraits"> | [Download VPK](McGinnis/Pink-Tee-Soyjak-McGinnis.vpk?raw=true) |
 | <a href="Mina/"><img src="Mina/previews/cover.png" width="112" alt="Mina"></a> | **[Mina](Mina/)**<br>Nocturne | <img src="Mina/previews/portraits.png" width="320" alt="Mina portraits"> | [Download VPK](Mina/Nocturne-Mina.vpk?raw=true) |
 | <a href="Mirage/"><img src="Mirage/previews/cover.png" width="112" alt="Mirage"></a> | **[Mirage](Mirage/)**<br>Carousel Soyjak | <img src="Mirage/previews/portraits.png" width="320" alt="Mirage portraits"> | [Download VPK](Mirage/Carousel-Soyjak-Mirage.vpk?raw=true) |
-| <a href="Nurse-Harrow/"><img src="Nurse-Harrow/previews/cover.png" width="112" alt="Nurse Harrow"></a> | **[Nurse Harrow](Nurse-Harrow/)**<br>Iceberg Soyjak | <img src="Nurse-Harrow/previews/portraits.png" width="320" alt="Nurse Harrow portraits"> | [Download VPK](Nurse-Harrow/Iceberg-Soyjak-Nurse-Harrow.vpk?raw=true) |
+| <a href="Nurse-Harrow/"><img src="Nurse-Harrow/previews/cover.png" width="112" alt="Nurse Harrow"></a> | **[Nurse Harrow](Nurse-Harrow/)**<br>Bluebell | <img src="Nurse-Harrow/previews/portraits.png" width="320" alt="Nurse Harrow portraits"> | [Download VPK](Nurse-Harrow/Bluebell-Nurse-Harrow.vpk?raw=true) |
 | <a href="Paige/"><img src="Paige/previews/cover.png" width="112" alt="Paige"></a> | **[Paige](Paige/)**<br>Daisy | <img src="Paige/previews/portraits.png" width="320" alt="Paige portraits"> | [Download VPK](Paige/Daisy-Paige.vpk?raw=true) |
 | <a href="Paradox/"><img src="Paradox/previews/cover.png" width="112" alt="Paradox"></a> | **[Paradox](Paradox/)**<br>Blender Soyjak | <img src="Paradox/previews/portraits.png" width="320" alt="Paradox portraits"> | [Download VPK](Paradox/Blender-Soyjak-Paradox.vpk?raw=true) |
 | <a href="Pocket/"><img src="Pocket/previews/cover.png" width="112" alt="Pocket"></a> | **[Pocket](Pocket/)**<br>After Hours | <img src="Pocket/previews/portraits.png" width="320" alt="Pocket portraits"> | [Download VPK](Pocket/After-Hours-Pocket.vpk?raw=true) |
@@ -40,6 +43,7 @@ All skins keep the original voice lines. Open a hero’s folder for the Blender 
 | <a href="Solomon/"><img src="Solomon/previews/cover.png" width="112" alt="Solomon"></a> | **[Solomon](Solomon/)**<br>Chessboard Soyjak | <img src="Solomon/previews/portraits.png" width="320" alt="Solomon portraits"> | [Download VPK](Solomon/Chessboard-Soyjak-Solomon.vpk?raw=true) |
 | <a href="Victor/"><img src="Victor/previews/cover.png" width="112" alt="Victor"></a> | **[Victor](Victor/)**<br>Square Specs Soyjak | <img src="Victor/previews/portraits.png" width="320" alt="Victor portraits"> | [Download VPK](Victor/Square-Specs-Soyjak-Victor.vpk?raw=true) |
 | <a href="Vindicta/"><img src="Vindicta/previews/cover.png" width="112" alt="Vindicta"></a> | **[Vindicta](Vindicta/)**<br>Scarlet Knit | <img src="Vindicta/previews/portraits.png" width="320" alt="Vindicta portraits"> | [Download VPK](Vindicta/Scarlet-Knit-Vindicta.vpk?raw=true) |
+| <a href="Violet/"><img src="Violet/previews/cover.png" width="112" alt="Violet"></a> | **[Violet](Violet/)**<br>Blue Hour | <img src="Violet/previews/portraits.png" width="320" alt="Violet portraits"> | [Download VPK](Violet/Blue-Hour-Violet.vpk?raw=true) |
 | <a href="Viscous/"><img src="Viscous/previews/cover.png" width="112" alt="Viscous"></a> | **[Viscous](Viscous/)**<br>Crosshatch Soyjak | <img src="Viscous/previews/portraits.png" width="320" alt="Viscous portraits"> | [Download VPK](Viscous/Crosshatch-Soyjak-Viscous.vpk?raw=true) |
 | <a href="Vyper/"><img src="Vyper/previews/cover.png" width="112" alt="Vyper"></a> | **[Vyper](Vyper/)**<br>Blackout Soyjak | <img src="Vyper/previews/portraits.png" width="320" alt="Vyper portraits"> | [Download VPK](Vyper/Blackout-Soyjak-Vyper.vpk?raw=true) |
 | <a href="Wraith/"><img src="Wraith/previews/cover.png" width="112" alt="Wraith"></a> | **[Wraith](Wraith/)**<br>Nightfall Soyjak | <img src="Wraith/previews/portraits.png" width="320" alt="Wraith portraits"> | [Download VPK](Wraith/Nightfall-Soyjak-Wraith.vpk?raw=true) |
