@@ -12,7 +12,7 @@ All skins keep the original voice lines. Open a hero’s folder for the Blender 
 
 | Preview | Hero | Top bar | Download |
 | --- | --- | --- | --- |
-| <a href="Abrams/"><img src="Abrams/previews/cover.png" width="112" alt="Abrams"></a> | **[Abrams](Abrams/)**<br>Brain Bridge Soyjak | <img src="Abrams/previews/portraits.png" width="320" alt="Abrams portraits"> | [Download VPK](Abrams/Brain-Bridge-Soyjak-Abrams.vpk?raw=true) |
+| <a href="Abrams/"><img src="Abrams/previews/cover.png" width="112" alt="Abrams"></a> | **[Abrams](Abrams/)**<br>Smoke Signal | <img src="Abrams/previews/portraits.png" width="320" alt="Abrams portraits"> | [Download VPK](Abrams/Smoke-Signal-Abrams.vpk?raw=true) |
 | <a href="Apollo/"><img src="Apollo/previews/cover.png" width="112" alt="Apollo"></a> | **[Apollo](Apollo/)**<br>Hellfire Soyjak | <img src="Apollo/previews/portraits.png" width="320" alt="Apollo portraits"> | [Download VPK](Apollo/Hellfire-Soyjak-Apollo.vpk?raw=true) |
 | <a href="Baba/"><img src="Baba/previews/cover.png" width="112" alt="Baba"></a> | **[Baba](Baba/)**<br>Buttercup | <img src="Baba/previews/portraits.png" width="320" alt="Baba portraits"> | [Download VPK](Baba/Buttercup-Baba.vpk?raw=true) |
 | <a href="Bebop/"><img src="Bebop/previews/cover.png" width="112" alt="Bebop"></a> | **[Bebop](Bebop/)**<br>Cage Soyjak | <img src="Bebop/previews/portraits.png" width="320" alt="Bebop portraits"> | [Download VPK](Bebop/Cage-Soyjak-Bebop.vpk?raw=true) |
