@@ -1,6 +1,6 @@
 # Deadlock Soyjaks
 
-**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 38 skins · 397.7 MB
+**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 38 skins · 398.9 MB
 
 Includes Abrams, Apollo, Baba, Bebop, Billy, Celeste, Deadman Danny, Doorman, Dynamo, Graves, Grey Talon, Holliday, Infernus, Ivy, Kelvin, Lash, McGinnis, Mina, Mirage, Mo & Krill, Nurse Harrow, Paige, Paradox, Pocket, Rat King, Rem, Seven, Shiv, Silver, Sinclair, Solomon, Victor, Vindicta, Violet, Viscous, Vyper, Wraith and Yamato. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
 
@@ -48,7 +48,7 @@ All skins keep the original voice lines. Open a hero’s folder for the Blender 
 | <a href="Violet/"><img src="Violet/previews/cover.png" width="112" alt="Violet"></a> | **[Violet](Violet/)**<br>Blue Hour | <img src="Violet/previews/portraits.png" width="320" alt="Violet portraits"> | [Download VPK](Violet/Blue-Hour-Violet.vpk?raw=true) |
 | <a href="Viscous/"><img src="Viscous/previews/cover.png" width="112" alt="Viscous"></a> | **[Viscous](Viscous/)**<br>Crosshatch Soyjak | <img src="Viscous/previews/portraits.png" width="320" alt="Viscous portraits"> | [Download VPK](Viscous/Crosshatch-Soyjak-Viscous.vpk?raw=true) |
 | <a href="Vyper/"><img src="Vyper/previews/cover.png" width="112" alt="Vyper"></a> | **[Vyper](Vyper/)**<br>Blackout Soyjak | <img src="Vyper/previews/portraits.png" width="320" alt="Vyper portraits"> | [Download VPK](Vyper/Blackout-Soyjak-Vyper.vpk?raw=true) |
-| <a href="Wraith/"><img src="Wraith/previews/cover.png" width="112" alt="Wraith"></a> | **[Wraith](Wraith/)**<br>Nightfall Soyjak | <img src="Wraith/previews/portraits.png" width="320" alt="Wraith portraits"> | [Download VPK](Wraith/Nightfall-Soyjak-Wraith.vpk?raw=true) |
+| <a href="Wraith/"><img src="Wraith/previews/cover.png" width="112" alt="Wraith"></a> | **[Wraith](Wraith/)**<br>High Stakes | <img src="Wraith/previews/portraits.png" width="320" alt="Wraith portraits"> | [Download VPK](Wraith/High-Stakes-Wraith.vpk?raw=true) |
 | <a href="Yamato/"><img src="Yamato/previews/cover.png" width="112" alt="Yamato"></a> | **[Yamato](Yamato/)**<br>Cherry Blossom | <img src="Yamato/previews/portraits.png" width="320" alt="Yamato portraits"> | [Download VPK](Yamato/Cherry-Blossom-Yamato.vpk?raw=true) |
 
 ## Install
