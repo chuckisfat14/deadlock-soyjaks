@@ -1,8 +1,8 @@
 # Deadlock Soyjaks
 
-**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 21 skins · 208.5 MB
+**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 22 skins · 214.7 MB
 
-Includes Abrams, Ivy, Solomon, Dynamo, Paradox, Holliday, Seven, Shiv, Bebop, Infernus, Celeste, Doorman, Rat King, Nurse Harrow, Victor, Mina, Viscous, Paige, Rem, Pocket and McGinnis. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
+Includes Abrams, Ivy, Solomon, Dynamo, Paradox, Holliday, Seven, Shiv, Bebop, Infernus, Celeste, Doorman, Rat King, Nurse Harrow, Victor, Mina, Viscous, Paige, Rem, Pocket, McGinnis and Kelvin. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
 
 The combined file uses Git LFS. Use **Download Soyjaks.vpk** above or select **Download raw file** on GitHub.
 
@@ -31,6 +31,7 @@ All skins keep the original voice lines. Open a hero’s folder for the Blender 
 | <a href="Rem/"><img src="Rem/previews/cover.png" width="112" alt="Rem"></a> | **[Rem](Rem/)**<br>Fang Soyjak | <img src="Rem/previews/portraits.png" width="320" alt="Rem portraits"> | [Download VPK](Rem/Fang-Soyjak-Rem.vpk?raw=true) |
 | <a href="Pocket/"><img src="Pocket/previews/cover.png" width="112" alt="Pocket"></a> | **[Pocket](Pocket/)**<br>After Hours | <img src="Pocket/previews/portraits.png" width="320" alt="Pocket portraits"> | [Download VPK](Pocket/After-Hours-Pocket.vpk?raw=true) |
 | <a href="McGinnis/"><img src="McGinnis/previews/cover.png" width="112" alt="McGinnis"></a> | **[McGinnis](McGinnis/)**<br>Pink Tee Soyjak | <img src="McGinnis/previews/portraits.png" width="320" alt="McGinnis portraits"> | [Download VPK](McGinnis/Pink-Tee-Soyjak-McGinnis.vpk?raw=true) |
+| <a href="Kelvin/"><img src="Kelvin/previews/cover.png" width="112" alt="Kelvin"></a> | **[Kelvin](Kelvin/)**<br>Power Strip Soyjak | <img src="Kelvin/previews/portraits.png" width="320" alt="Kelvin portraits"> | [Download VPK](Kelvin/Power-Strip-Soyjak-Kelvin.vpk?raw=true) |
 
 ## Install
 
