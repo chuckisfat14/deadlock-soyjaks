@@ -1,8 +1,8 @@
 # Deadlock Soyjaks
 
-**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 37 skins · 389.2 MB
+**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 38 skins · 396.8 MB
 
-Includes Abrams, Apollo, Baba, Bebop, Billy, Celeste, Deadman Danny, Doorman, Dynamo, Graves, Grey Talon, Holliday, Infernus, Ivy, Kelvin, Lash, McGinnis, Mina, Mirage, Nurse Harrow, Paige, Paradox, Pocket, Rat King, Rem, Seven, Shiv, Silver, Sinclair, Solomon, Victor, Vindicta, Violet, Viscous, Vyper, Wraith and Yamato. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
+Includes Abrams, Apollo, Baba, Bebop, Billy, Celeste, Deadman Danny, Doorman, Dynamo, Graves, Grey Talon, Holliday, Infernus, Ivy, Kelvin, Lash, McGinnis, Mina, Mirage, Mo & Krill, Nurse Harrow, Paige, Paradox, Pocket, Rat King, Rem, Seven, Shiv, Silver, Sinclair, Solomon, Victor, Vindicta, Violet, Viscous, Vyper, Wraith and Yamato. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
 
 Baba and Violet are flagged as in development in build 6968. Skins do not unlock heroes. A game update may change their models.
 
@@ -31,6 +31,7 @@ All skins keep the original voice lines. Open a hero’s folder for the Blender 
 | <a href="McGinnis/"><img src="McGinnis/previews/cover.png" width="112" alt="McGinnis"></a> | **[McGinnis](McGinnis/)**<br>Pink Tee Soyjak | <img src="McGinnis/previews/portraits.png" width="320" alt="McGinnis portraits"> | [Download VPK](McGinnis/Pink-Tee-Soyjak-McGinnis.vpk?raw=true) |
 | <a href="Mina/"><img src="Mina/previews/cover.png" width="112" alt="Mina"></a> | **[Mina](Mina/)**<br>Nocturne | <img src="Mina/previews/portraits.png" width="320" alt="Mina portraits"> | [Download VPK](Mina/Nocturne-Mina.vpk?raw=true) |
 | <a href="Mirage/"><img src="Mirage/previews/cover.png" width="112" alt="Mirage"></a> | **[Mirage](Mirage/)**<br>Carousel Soyjak | <img src="Mirage/previews/portraits.png" width="320" alt="Mirage portraits"> | [Download VPK](Mirage/Carousel-Soyjak-Mirage.vpk?raw=true) |
+| <a href="Mo-and-Krill/"><img src="Mo-and-Krill/previews/cover.png" width="112" alt="Mo & Krill"></a> | **[Mo & Krill](Mo-and-Krill/)**<br>Seeing Red | <img src="Mo-and-Krill/previews/portraits.png" width="320" alt="Mo & Krill portraits"> | [Download VPK](Mo-and-Krill/Seeing-Red-Mo-and-Krill.vpk?raw=true) |
 | <a href="Nurse-Harrow/"><img src="Nurse-Harrow/previews/cover.png" width="112" alt="Nurse Harrow"></a> | **[Nurse Harrow](Nurse-Harrow/)**<br>Bluebell | <img src="Nurse-Harrow/previews/portraits.png" width="320" alt="Nurse Harrow portraits"> | [Download VPK](Nurse-Harrow/Bluebell-Nurse-Harrow.vpk?raw=true) |
 | <a href="Paige/"><img src="Paige/previews/cover.png" width="112" alt="Paige"></a> | **[Paige](Paige/)**<br>Daisy | <img src="Paige/previews/portraits.png" width="320" alt="Paige portraits"> | [Download VPK](Paige/Daisy-Paige.vpk?raw=true) |
 | <a href="Paradox/"><img src="Paradox/previews/cover.png" width="112" alt="Paradox"></a> | **[Paradox](Paradox/)**<br>Blender Soyjak | <img src="Paradox/previews/portraits.png" width="320" alt="Paradox portraits"> | [Download VPK](Paradox/Blender-Soyjak-Paradox.vpk?raw=true) |
