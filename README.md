@@ -1,8 +1,8 @@
 # Deadlock Soyjaks
 
-**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 33 skins · 342.7 MB
+**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 34 skins · 358.0 MB
 
-Includes Abrams, Apollo, Bebop, Billy, Celeste, Deadman Danny, Doorman, Dynamo, Graves, Grey Talon, Holliday, Infernus, Ivy, Kelvin, Lash, McGinnis, Mina, Mirage, Nurse Harrow, Paige, Paradox, Pocket, Rat King, Rem, Seven, Shiv, Sinclair, Solomon, Victor, Vindicta, Viscous, Vyper and Yamato. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
+Includes Abrams, Apollo, Bebop, Billy, Celeste, Deadman Danny, Doorman, Dynamo, Graves, Grey Talon, Holliday, Infernus, Ivy, Kelvin, Lash, McGinnis, Mina, Mirage, Nurse Harrow, Paige, Paradox, Pocket, Rat King, Rem, Seven, Shiv, Sinclair, Solomon, Victor, Vindicta, Viscous, Vyper, Wraith and Yamato. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
 
 The combined file uses Git LFS. Use **Download Soyjaks.vpk** above or select **Download raw file** on GitHub.
 
@@ -42,6 +42,7 @@ All skins keep the original voice lines. Open a hero’s folder for the Blender 
 | <a href="Vindicta/"><img src="Vindicta/previews/cover.png" width="112" alt="Vindicta"></a> | **[Vindicta](Vindicta/)**<br>Scarlet Knit | <img src="Vindicta/previews/portraits.png" width="320" alt="Vindicta portraits"> | [Download VPK](Vindicta/Scarlet-Knit-Vindicta.vpk?raw=true) |
 | <a href="Viscous/"><img src="Viscous/previews/cover.png" width="112" alt="Viscous"></a> | **[Viscous](Viscous/)**<br>Crosshatch Soyjak | <img src="Viscous/previews/portraits.png" width="320" alt="Viscous portraits"> | [Download VPK](Viscous/Crosshatch-Soyjak-Viscous.vpk?raw=true) |
 | <a href="Vyper/"><img src="Vyper/previews/cover.png" width="112" alt="Vyper"></a> | **[Vyper](Vyper/)**<br>Blackout Soyjak | <img src="Vyper/previews/portraits.png" width="320" alt="Vyper portraits"> | [Download VPK](Vyper/Blackout-Soyjak-Vyper.vpk?raw=true) |
+| <a href="Wraith/"><img src="Wraith/previews/cover.png" width="112" alt="Wraith"></a> | **[Wraith](Wraith/)**<br>Nightfall Soyjak | <img src="Wraith/previews/portraits.png" width="320" alt="Wraith portraits"> | [Download VPK](Wraith/Nightfall-Soyjak-Wraith.vpk?raw=true) |
 | <a href="Yamato/"><img src="Yamato/previews/cover.png" width="112" alt="Yamato"></a> | **[Yamato](Yamato/)**<br>Cherry Blossom | <img src="Yamato/previews/portraits.png" width="320" alt="Yamato portraits"> | [Download VPK](Yamato/Cherry-Blossom-Yamato.vpk?raw=true) |
 
 ## Install
