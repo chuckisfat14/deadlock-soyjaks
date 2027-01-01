@@ -2,7 +2,7 @@
 
 An elderly woman with soft gray curls, angular reading glasses and a pink dress printed with yellow buttercups.
 
-Baba is flagged as in development in build 6965. Skins do not unlock heroes. A game update may change their models.
+Baba is flagged as in development in build 6968. Skins do not unlock heroes. A game update may change their models.
 
 **[Download the VPK](Buttercup-Baba.vpk?raw=true)** · [Turntable](previews/turntable.mp4) · [Motion preview](previews/motion.mp4) · [Icon sheet](previews/icons.png)
 

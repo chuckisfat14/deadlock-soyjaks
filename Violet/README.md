@@ -2,7 +2,7 @@
 
 A scarlet beret follows Violet’s original hat animation above round glasses, blue-black hair and a black turtleneck.
 
-Violet is flagged as in development in build 6965. Skins do not unlock heroes. A game update may change their models.
+Violet is flagged as in development in build 6968. Skins do not unlock heroes. A game update may change their models.
 
 **[Download the VPK](Blue-Hour-Violet.vpk?raw=true)** · [Turntable](previews/turntable.mp4) · [Motion preview](previews/motion.mp4) · [Icon sheet](previews/icons.png)
 

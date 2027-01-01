@@ -4,7 +4,7 @@
 
 Includes Abrams, Apollo, Baba, Bebop, Billy, Celeste, Deadman Danny, Doorman, Dynamo, Graves, Grey Talon, Holliday, Infernus, Ivy, Kelvin, Lash, McGinnis, Mina, Mirage, Nurse Harrow, Paige, Paradox, Pocket, Rat King, Rem, Seven, Shiv, Sinclair, Solomon, Victor, Vindicta, Violet, Viscous, Vyper, Wraith and Yamato. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
 
-Baba and Violet are flagged as in development in build 6965. Skins do not unlock heroes. A game update may change their models.
+Baba and Violet are flagged as in development in build 6968. Skins do not unlock heroes. A game update may change their models.
 
 The combined file uses Git LFS. Use **Download Soyjaks.vpk** above or select **Download raw file** on GitHub.
 
@@ -53,4 +53,4 @@ All skins keep the original voice lines. Open a hero’s folder for the Blender 
 
 Close Deadlock. In [Deadlock Mod Manager](https://deadlockmods.app/), choose **Mods Library → Add Local Mod** and select the bundle or your chosen individual VPKs. Disable conflicting skins, enable your choices and select **Launch modded**.
 
-Checked offline against Deadlock build 6965. In-game lighting and effects may differ.
+Checked offline against Deadlock build 6968. In-game lighting and effects may differ.
