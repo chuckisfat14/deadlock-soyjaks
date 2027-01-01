@@ -1,8 +1,8 @@
 # Deadlock Soyjaks
 
-**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 22 skins · 214.7 MB
+**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 24 skins · 244.1 MB
 
-Includes Abrams, Ivy, Solomon, Dynamo, Paradox, Holliday, Seven, Shiv, Bebop, Infernus, Celeste, Doorman, Rat King, Nurse Harrow, Victor, Mina, Viscous, Paige, Rem, Pocket, McGinnis and Kelvin. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
+Includes Abrams, Ivy, Solomon, Dynamo, Paradox, Holliday, Seven, Shiv, Bebop, Infernus, Doorman, Rat King, Nurse Harrow, Victor, Mina, Viscous, Paige, Rem, Pocket, McGinnis, Kelvin, Lash, Grey Talon and Deadman Danny. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
 
 The combined file uses Git LFS. Use **Download Soyjaks.vpk** above or select **Download raw file** on GitHub.
 
@@ -20,7 +20,6 @@ All skins keep the original voice lines. Open a hero’s folder for the Blender 
 | <a href="Shiv/"><img src="Shiv/previews/cover.png" width="112" alt="Shiv"></a> | **[Shiv](Shiv/)**<br>Nest Soyjak | <img src="Shiv/previews/portraits.png" width="320" alt="Shiv portraits"> | [Download VPK](Shiv/Nest-Soyjak-Shiv.vpk?raw=true) |
 | <a href="Bebop/"><img src="Bebop/previews/cover.png" width="112" alt="Bebop"></a> | **[Bebop](Bebop/)**<br>Cage Soyjak | <img src="Bebop/previews/portraits.png" width="320" alt="Bebop portraits"> | [Download VPK](Bebop/Cage-Soyjak-Bebop.vpk?raw=true) |
 | <a href="Infernus/"><img src="Infernus/previews/cover.png" width="112" alt="Infernus"></a> | **[Infernus](Infernus/)**<br>Candle Soyjak | <img src="Infernus/previews/portraits.png" width="320" alt="Infernus portraits"> | [Download VPK](Infernus/Candle-Soyjak-Infernus.vpk?raw=true) |
-| <a href="Celeste/"><img src="Celeste/previews/cover.png" width="112" alt="Celeste"></a> | **[Celeste](Celeste/)**<br>Twin Spires Soyjak | <img src="Celeste/previews/portraits.png" width="320" alt="Celeste portraits"> | [Download VPK](Celeste/Twin-Spires-Soyjak-Celeste.vpk?raw=true) |
 | <a href="Doorman/"><img src="Doorman/previews/cover.png" width="112" alt="Doorman"></a> | **[Doorman](Doorman/)**<br>Chad | <img src="Doorman/previews/portraits.png" width="320" alt="Doorman portraits"> | [Download VPK](Doorman/Chad-Doorman.vpk?raw=true) |
 | <a href="Rat-King/"><img src="Rat-King/previews/cover.png" width="112" alt="Rat King"></a> | **[Rat King](Rat-King/)**<br>Carousel Soyjak | <img src="Rat-King/previews/portraits.png" width="320" alt="Rat King portraits"> | [Download VPK](Rat-King/Carousel-Soyjak-Rat-King.vpk?raw=true) |
 | <a href="Nurse-Harrow/"><img src="Nurse-Harrow/previews/cover.png" width="112" alt="Nurse Harrow"></a> | **[Nurse Harrow](Nurse-Harrow/)**<br>Iceberg Soyjak | <img src="Nurse-Harrow/previews/portraits.png" width="320" alt="Nurse Harrow portraits"> | [Download VPK](Nurse-Harrow/Iceberg-Soyjak-Nurse-Harrow.vpk?raw=true) |
@@ -32,6 +31,9 @@ All skins keep the original voice lines. Open a hero’s folder for the Blender 
 | <a href="Pocket/"><img src="Pocket/previews/cover.png" width="112" alt="Pocket"></a> | **[Pocket](Pocket/)**<br>After Hours | <img src="Pocket/previews/portraits.png" width="320" alt="Pocket portraits"> | [Download VPK](Pocket/After-Hours-Pocket.vpk?raw=true) |
 | <a href="McGinnis/"><img src="McGinnis/previews/cover.png" width="112" alt="McGinnis"></a> | **[McGinnis](McGinnis/)**<br>Pink Tee Soyjak | <img src="McGinnis/previews/portraits.png" width="320" alt="McGinnis portraits"> | [Download VPK](McGinnis/Pink-Tee-Soyjak-McGinnis.vpk?raw=true) |
 | <a href="Kelvin/"><img src="Kelvin/previews/cover.png" width="112" alt="Kelvin"></a> | **[Kelvin](Kelvin/)**<br>Power Strip Soyjak | <img src="Kelvin/previews/portraits.png" width="320" alt="Kelvin portraits"> | [Download VPK](Kelvin/Power-Strip-Soyjak-Kelvin.vpk?raw=true) |
+| <a href="Lash/"><img src="Lash/previews/cover.png" width="112" alt="Lash"></a> | **[Lash](Lash/)**<br>Coil Soyjak | <img src="Lash/previews/portraits.png" width="320" alt="Lash portraits"> | [Download VPK](Lash/Coil-Soyjak-Lash.vpk?raw=true) |
+| <a href="Grey-Talon/"><img src="Grey-Talon/previews/cover.png" width="112" alt="Grey Talon"></a> | **[Grey Talon](Grey-Talon/)**<br>Bristle Soyjak | <img src="Grey-Talon/previews/portraits.png" width="320" alt="Grey Talon portraits"> | [Download VPK](Grey-Talon/Bristle-Soyjak-Grey-Talon.vpk?raw=true) |
+| <a href="Deadman-Danny/"><img src="Deadman-Danny/previews/cover.png" width="112" alt="Deadman Danny"></a> | **[Deadman Danny](Deadman-Danny/)**<br>Graveyard Soyjak | <img src="Deadman-Danny/previews/portraits.png" width="320" alt="Deadman Danny portraits"> | [Download VPK](Deadman-Danny/Graveyard-Soyjak-Deadman-Danny.vpk?raw=true) |
 
 ## Install
 
