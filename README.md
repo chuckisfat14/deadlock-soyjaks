@@ -1,6 +1,6 @@
 # Deadlock Soyjaks
 
-**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 40 skins · 418.0 MB
+**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 40 skins · 417.5 MB
 
 Includes Abrams, Apollo, Baba, Bebop, Billy, Calico, Celeste, Deadman Danny, Doorman, Dynamo, Graves, Grey Talon, Holliday, Infernus, Ivy, Kelvin, Lady Geist, Lash, McGinnis, Mina, Mirage, Mo & Krill, Nurse Harrow, Paige, Paradox, Pocket, Rat King, Rem, Seven, Shiv, Silver, Sinclair, Solomon, Victor, Vindicta, Violet, Viscous, Vyper, Wraith and Yamato. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
 
@@ -41,7 +41,7 @@ All skins keep the original voice lines. Open a hero’s folder for the Blender 
 | <a href="Rat-King/"><img src="Rat-King/previews/cover.png" width="112" alt="Rat King"></a> | **[Rat King](Rat-King/)**<br>Ringlight Soyjak | <img src="Rat-King/previews/portraits.png" width="320" alt="Rat King portraits"> | [Download VPK](Rat-King/Ringlight-Soyjak-Rat-King.vpk?raw=true) |
 | <a href="Rem/"><img src="Rem/previews/cover.png" width="112" alt="Rem"></a> | **[Rem](Rem/)**<br>Fang Soyjak | <img src="Rem/previews/portraits.png" width="320" alt="Rem portraits"> | [Download VPK](Rem/Fang-Soyjak-Rem.vpk?raw=true) |
 | <a href="Seven/"><img src="Seven/previews/cover.png" width="112" alt="Seven"></a> | **[Seven](Seven/)**<br>Cabin Soyjak | <img src="Seven/previews/portraits.png" width="320" alt="Seven portraits"> | [Download VPK](Seven/Cabin-Soyjak-Seven.vpk?raw=true) |
-| <a href="Shiv/"><img src="Shiv/previews/cover.png" width="112" alt="Shiv"></a> | **[Shiv](Shiv/)**<br>Nest Soyjak | <img src="Shiv/previews/portraits.png" width="320" alt="Shiv portraits"> | [Download VPK](Shiv/Nest-Soyjak-Shiv.vpk?raw=true) |
+| <a href="Shiv/"><img src="Shiv/previews/cover.png" width="112" alt="Shiv"></a> | **[Shiv](Shiv/)**<br>Sharp Suit | <img src="Shiv/previews/portraits.png" width="320" alt="Shiv portraits"> | [Download VPK](Shiv/Sharp-Suit-Shiv.vpk?raw=true) |
 | <a href="Silver/"><img src="Silver/previews/cover.png" width="112" alt="Silver"></a> | **[Silver](Silver/)**<br>Howl | <img src="Silver/previews/portraits.png" width="320" alt="Silver portraits"> | [Download VPK](Silver/Howl-Silver.vpk?raw=true) |
 | <a href="Sinclair/"><img src="Sinclair/previews/cover.png" width="112" alt="Sinclair"></a> | **[Sinclair](Sinclair/)**<br>Rictus Soyjak | <img src="Sinclair/previews/portraits.png" width="320" alt="Sinclair portraits"> | [Download VPK](Sinclair/Rictus-Soyjak-Sinclair.vpk?raw=true) |
 | <a href="Solomon/"><img src="Solomon/previews/cover.png" width="112" alt="Solomon"></a> | **[Solomon](Solomon/)**<br>Chessboard Soyjak | <img src="Solomon/previews/portraits.png" width="320" alt="Solomon portraits"> | [Download VPK](Solomon/Chessboard-Soyjak-Solomon.vpk?raw=true) |
