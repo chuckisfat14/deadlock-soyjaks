@@ -1,8 +1,8 @@
 # Deadlock Soyjaks
 
-**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 39 skins · 406.6 MB
+**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 40 skins · 418.0 MB
 
-Includes Abrams, Apollo, Baba, Bebop, Billy, Celeste, Deadman Danny, Doorman, Dynamo, Graves, Grey Talon, Holliday, Infernus, Ivy, Kelvin, Lady Geist, Lash, McGinnis, Mina, Mirage, Mo & Krill, Nurse Harrow, Paige, Paradox, Pocket, Rat King, Rem, Seven, Shiv, Silver, Sinclair, Solomon, Victor, Vindicta, Violet, Viscous, Vyper, Wraith and Yamato. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
+Includes Abrams, Apollo, Baba, Bebop, Billy, Calico, Celeste, Deadman Danny, Doorman, Dynamo, Graves, Grey Talon, Holliday, Infernus, Ivy, Kelvin, Lady Geist, Lash, McGinnis, Mina, Mirage, Mo & Krill, Nurse Harrow, Paige, Paradox, Pocket, Rat King, Rem, Seven, Shiv, Silver, Sinclair, Solomon, Victor, Vindicta, Violet, Viscous, Vyper, Wraith and Yamato. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
 
 Baba and Violet are flagged as in development in build 6968. Skins do not unlock heroes. A game update may change their models.
 
@@ -17,6 +17,7 @@ All skins keep the original voice lines. Open a hero’s folder for the Blender 
 | <a href="Baba/"><img src="Baba/previews/cover.png" width="112" alt="Baba"></a> | **[Baba](Baba/)**<br>Buttercup | <img src="Baba/previews/portraits.png" width="320" alt="Baba portraits"> | [Download VPK](Baba/Buttercup-Baba.vpk?raw=true) |
 | <a href="Bebop/"><img src="Bebop/previews/cover.png" width="112" alt="Bebop"></a> | **[Bebop](Bebop/)**<br>Cage Soyjak | <img src="Bebop/previews/portraits.png" width="320" alt="Bebop portraits"> | [Download VPK](Bebop/Cage-Soyjak-Bebop.vpk?raw=true) |
 | <a href="Billy/"><img src="Billy/previews/cover.png" width="112" alt="Billy"></a> | **[Billy](Billy/)**<br>Twin Spires Soyjak | <img src="Billy/previews/portraits.png" width="320" alt="Billy portraits"> | [Download VPK](Billy/Twin-Spires-Soyjak-Billy.vpk?raw=true) |
+| <a href="Calico/"><img src="Calico/previews/cover.png" width="112" alt="Calico"></a> | **[Calico](Calico/)**<br>Night Shift | <img src="Calico/previews/portraits.png" width="320" alt="Calico portraits"> | [Download VPK](Calico/Night-Shift-Calico.vpk?raw=true) |
 | <a href="Celeste/"><img src="Celeste/previews/cover.png" width="112" alt="Celeste"></a> | **[Celeste](Celeste/)**<br>Real Unicorn | <img src="Celeste/previews/portraits.png" width="320" alt="Celeste portraits"> | [Download VPK](Celeste/Real-Unicorn-Celeste.vpk?raw=true) |
 | <a href="Deadman-Danny/"><img src="Deadman-Danny/previews/cover.png" width="112" alt="Deadman Danny"></a> | **[Deadman Danny](Deadman-Danny/)**<br>Graveyard Soyjak | <img src="Deadman-Danny/previews/portraits.png" width="320" alt="Deadman Danny portraits"> | [Download VPK](Deadman-Danny/Graveyard-Soyjak-Deadman-Danny.vpk?raw=true) |
 | <a href="Doorman/"><img src="Doorman/previews/cover.png" width="112" alt="Doorman"></a> | **[Doorman](Doorman/)**<br>Chad | <img src="Doorman/previews/portraits.png" width="320" alt="Doorman portraits"> | [Download VPK](Doorman/Chad-Doorman.vpk?raw=true) |
