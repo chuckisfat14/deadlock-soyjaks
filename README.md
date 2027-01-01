@@ -1,6 +1,6 @@
 # Deadlock Soyjaks
 
-**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 38 skins · 397.4 MB
+**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 38 skins · 397.7 MB
 
 Includes Abrams, Apollo, Baba, Bebop, Billy, Celeste, Deadman Danny, Doorman, Dynamo, Graves, Grey Talon, Holliday, Infernus, Ivy, Kelvin, Lash, McGinnis, Mina, Mirage, Mo & Krill, Nurse Harrow, Paige, Paradox, Pocket, Rat King, Rem, Seven, Shiv, Silver, Sinclair, Solomon, Victor, Vindicta, Violet, Viscous, Vyper, Wraith and Yamato. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
 
@@ -25,7 +25,7 @@ All skins keep the original voice lines. Open a hero’s folder for the Blender 
 | <a href="Grey-Talon/"><img src="Grey-Talon/previews/cover.png" width="112" alt="Grey Talon"></a> | **[Grey Talon](Grey-Talon/)**<br>White Pine | <img src="Grey-Talon/previews/portraits.png" width="320" alt="Grey Talon portraits"> | [Download VPK](Grey-Talon/White-Pine-Grey-Talon.vpk?raw=true) |
 | <a href="Holliday/"><img src="Holliday/previews/cover.png" width="112" alt="Holliday"></a> | **[Holliday](Holliday/)**<br>High Noon | <img src="Holliday/previews/portraits.png" width="320" alt="Holliday portraits"> | [Download VPK](Holliday/High-Noon-Holliday.vpk?raw=true) |
 | <a href="Infernus/"><img src="Infernus/previews/cover.png" width="112" alt="Infernus"></a> | **[Infernus](Infernus/)**<br>Candle Soyjak | <img src="Infernus/previews/portraits.png" width="320" alt="Infernus portraits"> | [Download VPK](Infernus/Candle-Soyjak-Infernus.vpk?raw=true) |
-| <a href="Ivy/"><img src="Ivy/previews/cover.png" width="112" alt="Ivy"></a> | **[Ivy](Ivy/)**<br>Waterfall Soyjak | <img src="Ivy/previews/portraits.png" width="320" alt="Ivy portraits"> | [Download VPK](Ivy/Waterfall-Soyjak-Ivy.vpk?raw=true) |
+| <a href="Ivy/"><img src="Ivy/previews/cover.png" width="112" alt="Ivy"></a> | **[Ivy](Ivy/)**<br>Afterimage | <img src="Ivy/previews/portraits.png" width="320" alt="Ivy portraits"> | [Download VPK](Ivy/Afterimage-Ivy.vpk?raw=true) |
 | <a href="Kelvin/"><img src="Kelvin/previews/cover.png" width="112" alt="Kelvin"></a> | **[Kelvin](Kelvin/)**<br>Power Strip Soyjak | <img src="Kelvin/previews/portraits.png" width="320" alt="Kelvin portraits"> | [Download VPK](Kelvin/Power-Strip-Soyjak-Kelvin.vpk?raw=true) |
 | <a href="Lash/"><img src="Lash/previews/cover.png" width="112" alt="Lash"></a> | **[Lash](Lash/)**<br>Coil Soyjak | <img src="Lash/previews/portraits.png" width="320" alt="Lash portraits"> | [Download VPK](Lash/Coil-Soyjak-Lash.vpk?raw=true) |
 | <a href="McGinnis/"><img src="McGinnis/previews/cover.png" width="112" alt="McGinnis"></a> | **[McGinnis](McGinnis/)**<br>Pink Tee Soyjak | <img src="McGinnis/previews/portraits.png" width="320" alt="McGinnis portraits"> | [Download VPK](McGinnis/Pink-Tee-Soyjak-McGinnis.vpk?raw=true) |
