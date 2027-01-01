@@ -1,6 +1,6 @@
 # Deadlock Soyjaks
 
-**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 40 skins · 417.4 MB
+**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 40 skins · 424.0 MB
 
 Includes Abrams, Apollo, Baba, Bebop, Billy, Calico, Celeste, Deadman Danny, Doorman, Dynamo, Graves, Grey Talon, Holliday, Infernus, Ivy, Kelvin, Lady Geist, Lash, McGinnis, Mina, Mirage, Mo & Krill, Nurse Harrow, Paige, Paradox, Pocket, Rat King, Rem, Seven, Shiv, Silver, Sinclair, Solomon, Victor, Vindicta, Violet, Viscous, Vyper, Wraith and Yamato. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
 
@@ -23,8 +23,8 @@ All skins keep the original voice lines. Open a hero’s folder for the Blender 
 | <a href="Doorman/"><img src="Doorman/previews/cover.png" width="112" alt="Doorman"></a> | **[Doorman](Doorman/)**<br>Chad | <img src="Doorman/previews/portraits.png" width="320" alt="Doorman portraits"> | [Download VPK](Doorman/Chad-Doorman.vpk?raw=true) |
 | <a href="Dynamo/"><img src="Dynamo/previews/cover.png" width="112" alt="Dynamo"></a> | **[Dynamo](Dynamo/)**<br>Buffering Soyjak | <img src="Dynamo/previews/portraits.png" width="320" alt="Dynamo portraits"> | [Download VPK](Dynamo/Buffering-Soyjak-Dynamo.vpk?raw=true) |
 | <a href="Graves/"><img src="Graves/previews/cover.png" width="112" alt="Graves"></a> | **[Graves](Graves/)**<br>Hollow Gaze Soyjak | <img src="Graves/previews/portraits.png" width="320" alt="Graves portraits"> | [Download VPK](Graves/Hollow-Gaze-Soyjak-Graves.vpk?raw=true) |
-| <a href="Grey-Talon/"><img src="Grey-Talon/previews/cover.png" width="112" alt="Grey Talon"></a> | **[Grey Talon](Grey-Talon/)**<br>White Pine | <img src="Grey-Talon/previews/portraits.png" width="320" alt="Grey Talon portraits"> | [Download VPK](Grey-Talon/White-Pine-Grey-Talon.vpk?raw=true) |
-| <a href="Holliday/"><img src="Holliday/previews/cover.png" width="112" alt="Holliday"></a> | **[Holliday](Holliday/)**<br>High Noon | <img src="Holliday/previews/portraits.png" width="320" alt="Holliday portraits"> | [Download VPK](Holliday/High-Noon-Holliday.vpk?raw=true) |
+| <a href="Grey-Talon/"><img src="Grey-Talon/previews/cover.png" width="112" alt="Grey Talon"></a> | **[Grey Talon](Grey-Talon/)**<br>Scarlet Flight | <img src="Grey-Talon/previews/portraits.png" width="320" alt="Grey Talon portraits"> | [Download VPK](Grey-Talon/Scarlet-Flight-Grey-Talon.vpk?raw=true) |
+| <a href="Holliday/"><img src="Holliday/previews/cover.png" width="112" alt="Holliday"></a> | **[Holliday](Holliday/)**<br>Black Vinyl | <img src="Holliday/previews/portraits.png" width="320" alt="Holliday portraits"> | [Download VPK](Holliday/Black-Vinyl-Holliday.vpk?raw=true) |
 | <a href="Infernus/"><img src="Infernus/previews/cover.png" width="112" alt="Infernus"></a> | **[Infernus](Infernus/)**<br>Candle Soyjak | <img src="Infernus/previews/portraits.png" width="320" alt="Infernus portraits"> | [Download VPK](Infernus/Candle-Soyjak-Infernus.vpk?raw=true) |
 | <a href="Ivy/"><img src="Ivy/previews/cover.png" width="112" alt="Ivy"></a> | **[Ivy](Ivy/)**<br>Afterimage | <img src="Ivy/previews/portraits.png" width="320" alt="Ivy portraits"> | [Download VPK](Ivy/Afterimage-Ivy.vpk?raw=true) |
 | <a href="Kelvin/"><img src="Kelvin/previews/cover.png" width="112" alt="Kelvin"></a> | **[Kelvin](Kelvin/)**<br>Power Strip Soyjak | <img src="Kelvin/previews/portraits.png" width="320" alt="Kelvin portraits"> | [Download VPK](Kelvin/Power-Strip-Soyjak-Kelvin.vpk?raw=true) |
