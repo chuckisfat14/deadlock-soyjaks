@@ -1,8 +1,8 @@
 # Deadlock Soyjaks
 
-**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 24 skins · 244.1 MB
+**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 25 skins · 251.0 MB
 
-Includes Abrams, Ivy, Solomon, Dynamo, Paradox, Holliday, Seven, Shiv, Bebop, Infernus, Doorman, Rat King, Nurse Harrow, Victor, Mina, Viscous, Paige, Rem, Pocket, McGinnis, Kelvin, Lash, Grey Talon and Deadman Danny. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
+Includes Abrams, Ivy, Solomon, Dynamo, Paradox, Holliday, Seven, Shiv, Bebop, Infernus, Doorman, Rat King, Nurse Harrow, Victor, Mina, Viscous, Paige, Rem, Pocket, McGinnis, Kelvin, Lash, Grey Talon, Deadman Danny and Apollo. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
 
 The combined file uses Git LFS. Use **Download Soyjaks.vpk** above or select **Download raw file** on GitHub.
 
@@ -34,6 +34,7 @@ All skins keep the original voice lines. Open a hero’s folder for the Blender 
 | <a href="Lash/"><img src="Lash/previews/cover.png" width="112" alt="Lash"></a> | **[Lash](Lash/)**<br>Coil Soyjak | <img src="Lash/previews/portraits.png" width="320" alt="Lash portraits"> | [Download VPK](Lash/Coil-Soyjak-Lash.vpk?raw=true) |
 | <a href="Grey-Talon/"><img src="Grey-Talon/previews/cover.png" width="112" alt="Grey Talon"></a> | **[Grey Talon](Grey-Talon/)**<br>Bristle Soyjak | <img src="Grey-Talon/previews/portraits.png" width="320" alt="Grey Talon portraits"> | [Download VPK](Grey-Talon/Bristle-Soyjak-Grey-Talon.vpk?raw=true) |
 | <a href="Deadman-Danny/"><img src="Deadman-Danny/previews/cover.png" width="112" alt="Deadman Danny"></a> | **[Deadman Danny](Deadman-Danny/)**<br>Graveyard Soyjak | <img src="Deadman-Danny/previews/portraits.png" width="320" alt="Deadman Danny portraits"> | [Download VPK](Deadman-Danny/Graveyard-Soyjak-Deadman-Danny.vpk?raw=true) |
+| <a href="Apollo/"><img src="Apollo/previews/cover.png" width="112" alt="Apollo"></a> | **[Apollo](Apollo/)**<br>Hellfire Soyjak | <img src="Apollo/previews/portraits.png" width="320" alt="Apollo portraits"> | [Download VPK](Apollo/Hellfire-Soyjak-Apollo.vpk?raw=true) |
 
 ## Install
 
