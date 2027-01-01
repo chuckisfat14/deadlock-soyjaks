@@ -1,6 +1,6 @@
 # Deadlock Soyjaks
 
-**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 40 skins · 429.8 MB
+**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 40 skins · 429.7 MB
 
 Includes Abrams, Apollo, Baba, Bebop, Billy, Calico, Celeste, Deadman Danny, Doorman, Dynamo, Graves, Grey Talon, Holliday, Infernus, Ivy, Kelvin, Lady Geist, Lash, McGinnis, Mina, Mirage, Mo & Krill, Nurse Harrow, Paige, Paradox, Pocket, Rat King, Rem, Seven, Shiv, Silver, Sinclair, Solomon, Victor, Vindicta, Violet, Viscous, Vyper, Wraith and Yamato. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
 
@@ -29,7 +29,7 @@ All skins keep the original voice lines. Open a hero’s folder for the Blender 
 | <a href="Ivy/"><img src="Ivy/previews/cover.png" width="112" alt="Ivy"></a> | **[Ivy](Ivy/)**<br>Afterimage | <img src="Ivy/previews/portraits.png" width="320" alt="Ivy portraits"> | [Download VPK](Ivy/Afterimage-Ivy.vpk?raw=true) |
 | <a href="Kelvin/"><img src="Kelvin/previews/cover.png" width="112" alt="Kelvin"></a> | **[Kelvin](Kelvin/)**<br>Power Strip Soyjak | <img src="Kelvin/previews/portraits.png" width="320" alt="Kelvin portraits"> | [Download VPK](Kelvin/Power-Strip-Soyjak-Kelvin.vpk?raw=true) |
 | <a href="Lady-Geist/"><img src="Lady-Geist/previews/cover.png" width="112" alt="Lady Geist"></a> | **[Lady Geist](Lady-Geist/)**<br>Heartstrings | <img src="Lady-Geist/previews/portraits.png" width="320" alt="Lady Geist portraits"> | [Download VPK](Lady-Geist/Heartstrings-Lady-Geist.vpk?raw=true) |
-| <a href="Lash/"><img src="Lash/previews/cover.png" width="112" alt="Lash"></a> | **[Lash](Lash/)**<br>Coil Soyjak | <img src="Lash/previews/portraits.png" width="320" alt="Lash portraits"> | [Download VPK](Lash/Coil-Soyjak-Lash.vpk?raw=true) |
+| <a href="Lash/"><img src="Lash/previews/cover.png" width="112" alt="Lash"></a> | **[Lash](Lash/)**<br>Data Center | <img src="Lash/previews/portraits.png" width="320" alt="Lash portraits"> | [Download VPK](Lash/Data-Center-Lash.vpk?raw=true) |
 | <a href="McGinnis/"><img src="McGinnis/previews/cover.png" width="112" alt="McGinnis"></a> | **[McGinnis](McGinnis/)**<br>Pink Tee Soyjak | <img src="McGinnis/previews/portraits.png" width="320" alt="McGinnis portraits"> | [Download VPK](McGinnis/Pink-Tee-Soyjak-McGinnis.vpk?raw=true) |
 | <a href="Mina/"><img src="Mina/previews/cover.png" width="112" alt="Mina"></a> | **[Mina](Mina/)**<br>Nocturne | <img src="Mina/previews/portraits.png" width="320" alt="Mina portraits"> | [Download VPK](Mina/Nocturne-Mina.vpk?raw=true) |
 | <a href="Mirage/"><img src="Mirage/previews/cover.png" width="112" alt="Mirage"></a> | **[Mirage](Mirage/)**<br>Carousel Soyjak | <img src="Mirage/previews/portraits.png" width="320" alt="Mirage portraits"> | [Download VPK](Mirage/Carousel-Soyjak-Mirage.vpk?raw=true) |
