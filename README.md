@@ -1,8 +1,8 @@
 # Deadlock Soyjaks
 
-**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 18 skins · 167.3 MB
+**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 19 skins · 188.4 MB
 
-Includes Abrams, Ivy, Solomon, Dynamo, Paradox, Holliday, Seven, Shiv, Bebop, Infernus, Celeste, Doorman, Rat King, Nurse Harrow, Victor, Mina, Viscous and Paige. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
+Includes Abrams, Ivy, Solomon, Dynamo, Paradox, Holliday, Seven, Shiv, Bebop, Infernus, Celeste, Doorman, Rat King, Nurse Harrow, Victor, Mina, Viscous, Paige and Rem. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
 
 The combined file uses Git LFS. Use **Download Soyjaks.vpk** above or select **Download raw file** on GitHub.
 
@@ -28,6 +28,7 @@ All skins keep the original voice lines. Open a hero’s folder for the Blender 
 | <a href="Mina/"><img src="Mina/previews/cover.png" width="112" alt="Mina"></a> | **[Mina](Mina/)**<br>Nocturne | <img src="Mina/previews/portraits.png" width="320" alt="Mina portraits"> | [Download VPK](Mina/Nocturne-Mina.vpk?raw=true) |
 | <a href="Viscous/"><img src="Viscous/previews/cover.png" width="112" alt="Viscous"></a> | **[Viscous](Viscous/)**<br>Crosshatch Soyjak | <img src="Viscous/previews/portraits.png" width="320" alt="Viscous portraits"> | [Download VPK](Viscous/Crosshatch-Soyjak-Viscous.vpk?raw=true) |
 | <a href="Paige/"><img src="Paige/previews/cover.png" width="112" alt="Paige"></a> | **[Paige](Paige/)**<br>Daisy | <img src="Paige/previews/portraits.png" width="320" alt="Paige portraits"> | [Download VPK](Paige/Daisy-Paige.vpk?raw=true) |
+| <a href="Rem/"><img src="Rem/previews/cover.png" width="112" alt="Rem"></a> | **[Rem](Rem/)**<br>Fang Soyjak | <img src="Rem/previews/portraits.png" width="320" alt="Rem portraits"> | [Download VPK](Rem/Fang-Soyjak-Rem.vpk?raw=true) |
 
 ## Install
 
