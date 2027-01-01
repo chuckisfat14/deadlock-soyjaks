@@ -1,6 +1,6 @@
 # Deadlock Soyjaks
 
-**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 40 skins · 427.6 MB
+**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 40 skins · 429.8 MB
 
 Includes Abrams, Apollo, Baba, Bebop, Billy, Calico, Celeste, Deadman Danny, Doorman, Dynamo, Graves, Grey Talon, Holliday, Infernus, Ivy, Kelvin, Lady Geist, Lash, McGinnis, Mina, Mirage, Mo & Krill, Nurse Harrow, Paige, Paradox, Pocket, Rat King, Rem, Seven, Shiv, Silver, Sinclair, Solomon, Victor, Vindicta, Violet, Viscous, Vyper, Wraith and Yamato. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
 
@@ -15,7 +15,7 @@ All skins keep the original voice lines. Open a hero’s folder for the Blender 
 | <a href="Abrams/"><img src="Abrams/previews/cover.png" width="112" alt="Abrams"></a> | **[Abrams](Abrams/)**<br>Smoke Signal | <img src="Abrams/previews/portraits.png" width="320" alt="Abrams portraits"> | [Download VPK](Abrams/Smoke-Signal-Abrams.vpk?raw=true) |
 | <a href="Apollo/"><img src="Apollo/previews/cover.png" width="112" alt="Apollo"></a> | **[Apollo](Apollo/)**<br>Hellfire Soyjak | <img src="Apollo/previews/portraits.png" width="320" alt="Apollo portraits"> | [Download VPK](Apollo/Hellfire-Soyjak-Apollo.vpk?raw=true) |
 | <a href="Baba/"><img src="Baba/previews/cover.png" width="112" alt="Baba"></a> | **[Baba](Baba/)**<br>Buttercup | <img src="Baba/previews/portraits.png" width="320" alt="Baba portraits"> | [Download VPK](Baba/Buttercup-Baba.vpk?raw=true) |
-| <a href="Bebop/"><img src="Bebop/previews/cover.png" width="112" alt="Bebop"></a> | **[Bebop](Bebop/)**<br>Cage Soyjak | <img src="Bebop/previews/portraits.png" width="320" alt="Bebop portraits"> | [Download VPK](Bebop/Cage-Soyjak-Bebop.vpk?raw=true) |
+| <a href="Bebop/"><img src="Bebop/previews/cover.png" width="112" alt="Bebop"></a> | **[Bebop](Bebop/)**<br>Heavy Hand | <img src="Bebop/previews/portraits.png" width="320" alt="Bebop portraits"> | [Download VPK](Bebop/Heavy-Hand-Bebop.vpk?raw=true) |
 | <a href="Billy/"><img src="Billy/previews/cover.png" width="112" alt="Billy"></a> | **[Billy](Billy/)**<br>Twin Spires Soyjak | <img src="Billy/previews/portraits.png" width="320" alt="Billy portraits"> | [Download VPK](Billy/Twin-Spires-Soyjak-Billy.vpk?raw=true) |
 | <a href="Calico/"><img src="Calico/previews/cover.png" width="112" alt="Calico"></a> | **[Calico](Calico/)**<br>Night Shift | <img src="Calico/previews/portraits.png" width="320" alt="Calico portraits"> | [Download VPK](Calico/Night-Shift-Calico.vpk?raw=true) |
 | <a href="Celeste/"><img src="Celeste/previews/cover.png" width="112" alt="Celeste"></a> | **[Celeste](Celeste/)**<br>Real Unicorn | <img src="Celeste/previews/portraits.png" width="320" alt="Celeste portraits"> | [Download VPK](Celeste/Real-Unicorn-Celeste.vpk?raw=true) |
