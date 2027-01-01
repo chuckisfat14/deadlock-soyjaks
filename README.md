@@ -1,8 +1,8 @@
 # Deadlock Soyjaks
 
-**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 28 skins · 280.7 MB
+**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 28 skins · 276.2 MB
 
-Includes Abrams, Apollo, Bebop, Billy, Celeste, Deadman Danny, Doorman, Dynamo, Grey Talon, Holliday, Infernus, Ivy, Kelvin, Lash, McGinnis, Mina, Nurse Harrow, Paige, Paradox, Pocket, Rat King, Rem, Seven, Shiv, Solomon, Victor, Viscous and Vyper. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
+Includes Abrams, Apollo, Bebop, Billy, Celeste, Deadman Danny, Doorman, Dynamo, Grey Talon, Holliday, Infernus, Ivy, Kelvin, Lash, McGinnis, Mina, Nurse Harrow, Paige, Paradox, Pocket, Rem, Seven, Shiv, Solomon, Victor, Vindicta, Viscous and Vyper. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
 
 The combined file uses Git LFS. Use **Download Soyjaks.vpk** above or select **Download raw file** on GitHub.
 
@@ -30,12 +30,12 @@ All skins keep the original voice lines. Open a hero’s folder for the Blender 
 | <a href="Paige/"><img src="Paige/previews/cover.png" width="112" alt="Paige"></a> | **[Paige](Paige/)**<br>Daisy | <img src="Paige/previews/portraits.png" width="320" alt="Paige portraits"> | [Download VPK](Paige/Daisy-Paige.vpk?raw=true) |
 | <a href="Paradox/"><img src="Paradox/previews/cover.png" width="112" alt="Paradox"></a> | **[Paradox](Paradox/)**<br>Blender Soyjak | <img src="Paradox/previews/portraits.png" width="320" alt="Paradox portraits"> | [Download VPK](Paradox/Blender-Soyjak-Paradox.vpk?raw=true) |
 | <a href="Pocket/"><img src="Pocket/previews/cover.png" width="112" alt="Pocket"></a> | **[Pocket](Pocket/)**<br>After Hours | <img src="Pocket/previews/portraits.png" width="320" alt="Pocket portraits"> | [Download VPK](Pocket/After-Hours-Pocket.vpk?raw=true) |
-| <a href="Rat-King/"><img src="Rat-King/previews/cover.png" width="112" alt="Rat King"></a> | **[Rat King](Rat-King/)**<br>Carousel Soyjak | <img src="Rat-King/previews/portraits.png" width="320" alt="Rat King portraits"> | [Download VPK](Rat-King/Carousel-Soyjak-Rat-King.vpk?raw=true) |
 | <a href="Rem/"><img src="Rem/previews/cover.png" width="112" alt="Rem"></a> | **[Rem](Rem/)**<br>Fang Soyjak | <img src="Rem/previews/portraits.png" width="320" alt="Rem portraits"> | [Download VPK](Rem/Fang-Soyjak-Rem.vpk?raw=true) |
 | <a href="Seven/"><img src="Seven/previews/cover.png" width="112" alt="Seven"></a> | **[Seven](Seven/)**<br>Cabin Soyjak | <img src="Seven/previews/portraits.png" width="320" alt="Seven portraits"> | [Download VPK](Seven/Cabin-Soyjak-Seven.vpk?raw=true) |
 | <a href="Shiv/"><img src="Shiv/previews/cover.png" width="112" alt="Shiv"></a> | **[Shiv](Shiv/)**<br>Nest Soyjak | <img src="Shiv/previews/portraits.png" width="320" alt="Shiv portraits"> | [Download VPK](Shiv/Nest-Soyjak-Shiv.vpk?raw=true) |
 | <a href="Solomon/"><img src="Solomon/previews/cover.png" width="112" alt="Solomon"></a> | **[Solomon](Solomon/)**<br>Chessboard Soyjak | <img src="Solomon/previews/portraits.png" width="320" alt="Solomon portraits"> | [Download VPK](Solomon/Chessboard-Soyjak-Solomon.vpk?raw=true) |
 | <a href="Victor/"><img src="Victor/previews/cover.png" width="112" alt="Victor"></a> | **[Victor](Victor/)**<br>Square Specs Soyjak | <img src="Victor/previews/portraits.png" width="320" alt="Victor portraits"> | [Download VPK](Victor/Square-Specs-Soyjak-Victor.vpk?raw=true) |
+| <a href="Vindicta/"><img src="Vindicta/previews/cover.png" width="112" alt="Vindicta"></a> | **[Vindicta](Vindicta/)**<br>Scarlet Knit | <img src="Vindicta/previews/portraits.png" width="320" alt="Vindicta portraits"> | [Download VPK](Vindicta/Scarlet-Knit-Vindicta.vpk?raw=true) |
 | <a href="Viscous/"><img src="Viscous/previews/cover.png" width="112" alt="Viscous"></a> | **[Viscous](Viscous/)**<br>Crosshatch Soyjak | <img src="Viscous/previews/portraits.png" width="320" alt="Viscous portraits"> | [Download VPK](Viscous/Crosshatch-Soyjak-Viscous.vpk?raw=true) |
 | <a href="Vyper/"><img src="Vyper/previews/cover.png" width="112" alt="Vyper"></a> | **[Vyper](Vyper/)**<br>Blackout Soyjak | <img src="Vyper/previews/portraits.png" width="320" alt="Vyper portraits"> | [Download VPK](Vyper/Blackout-Soyjak-Vyper.vpk?raw=true) |
 
