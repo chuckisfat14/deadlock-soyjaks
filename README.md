@@ -1,6 +1,6 @@
 # Deadlock Soyjaks
 
-**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 40 skins · 427.2 MB
+**[Download Soyjaks.vpk](Soyjaks.vpk?raw=true)** · 40 skins · 427.6 MB
 
 Includes Abrams, Apollo, Baba, Bebop, Billy, Calico, Celeste, Deadman Danny, Doorman, Dynamo, Graves, Grey Talon, Holliday, Infernus, Ivy, Kelvin, Lady Geist, Lash, McGinnis, Mina, Mirage, Mo & Krill, Nurse Harrow, Paige, Paradox, Pocket, Rat King, Rem, Seven, Shiv, Silver, Sinclair, Solomon, Victor, Vindicta, Violet, Viscous, Vyper, Wraith and Yamato. Use the bundle **or** individual files. Enabling both for the same hero can cause conflicts.
 
@@ -36,7 +36,7 @@ All skins keep the original voice lines. Open a hero’s folder for the Blender 
 | <a href="Mo-and-Krill/"><img src="Mo-and-Krill/previews/cover.png" width="112" alt="Mo & Krill"></a> | **[Mo & Krill](Mo-and-Krill/)**<br>Seeing Red | <img src="Mo-and-Krill/previews/portraits.png" width="320" alt="Mo & Krill portraits"> | [Download VPK](Mo-and-Krill/Seeing-Red-Mo-and-Krill.vpk?raw=true) |
 | <a href="Nurse-Harrow/"><img src="Nurse-Harrow/previews/cover.png" width="112" alt="Nurse Harrow"></a> | **[Nurse Harrow](Nurse-Harrow/)**<br>Bluebell | <img src="Nurse-Harrow/previews/portraits.png" width="320" alt="Nurse Harrow portraits"> | [Download VPK](Nurse-Harrow/Bluebell-Nurse-Harrow.vpk?raw=true) |
 | <a href="Paige/"><img src="Paige/previews/cover.png" width="112" alt="Paige"></a> | **[Paige](Paige/)**<br>Daisy | <img src="Paige/previews/portraits.png" width="320" alt="Paige portraits"> | [Download VPK](Paige/Daisy-Paige.vpk?raw=true) |
-| <a href="Paradox/"><img src="Paradox/previews/cover.png" width="112" alt="Paradox"></a> | **[Paradox](Paradox/)**<br>Blender Soyjak | <img src="Paradox/previews/portraits.png" width="320" alt="Paradox portraits"> | [Download VPK](Paradox/Blender-Soyjak-Paradox.vpk?raw=true) |
+| <a href="Paradox/"><img src="Paradox/previews/cover.png" width="112" alt="Paradox"></a> | **[Paradox](Paradox/)**<br>Brainwave | <img src="Paradox/previews/portraits.png" width="320" alt="Paradox portraits"> | [Download VPK](Paradox/Brainwave-Paradox.vpk?raw=true) |
 | <a href="Pocket/"><img src="Pocket/previews/cover.png" width="112" alt="Pocket"></a> | **[Pocket](Pocket/)**<br>After Hours | <img src="Pocket/previews/portraits.png" width="320" alt="Pocket portraits"> | [Download VPK](Pocket/After-Hours-Pocket.vpk?raw=true) |
 | <a href="Rat-King/"><img src="Rat-King/previews/cover.png" width="112" alt="Rat King"></a> | **[Rat King](Rat-King/)**<br>Ringlight Soyjak | <img src="Rat-King/previews/portraits.png" width="320" alt="Rat King portraits"> | [Download VPK](Rat-King/Ringlight-Soyjak-Rat-King.vpk?raw=true) |
 | <a href="Rem/"><img src="Rem/previews/cover.png" width="112" alt="Rem"></a> | **[Rem](Rem/)**<br>Fang Soyjak | <img src="Rem/previews/portraits.png" width="320" alt="Rem portraits"> | [Download VPK](Rem/Fang-Soyjak-Rem.vpk?raw=true) |
